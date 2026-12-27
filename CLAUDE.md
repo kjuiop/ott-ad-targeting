@@ -36,7 +36,7 @@
 |---|---|---|
 | `model/` | 합성 시청 로그 생성, LightGBM 학습, 피처 중요도·성과 분석 | Python, LightGBM |
 | `serving/` | 광고 요청 → 점수 계산 → 기준선 이상이면 송출 | Kotlin, Spring Boot |
-| `docs/` | 설계 문서, 계획(`docs/claude/plan/`), Q&A(`docs/claude/question/`) | Markdown |
+| `docs/` | 설계 문서, 계획(`docs/claude/plan/`), Q&A(`docs/claude/question/`) — **로컬 전용(`.gitignore`), 레포에 올리지 않음** | Markdown |
 
 ## 리뷰 관점 (이 프로젝트 공통)
 - **데이터 누수**: 서빙 시점에 알 수 없는 값을 피처로 쓰지 않는가, train/test가 시간 기준으로 나뉘는가

@@ -12,7 +12,8 @@ PR 리뷰 코멘트를 반영합니다.
 | 파일 | 누가 고치나 |
 |---|---|
 | `model/`, `serving/` (학습 코드) | **사용자가 직접**. Claude는 무엇을 어떻게 고칠지 설명만 합니다 |
-| `.github/`, `.claude/`, `docs/`, `CLAUDE.md`, `README.md` | Claude가 Edit 툴로 수정할 수 있습니다 |
+| `.github/`, `.claude/`, `CLAUDE.md`, `README.md` | Claude가 Edit 툴로 수정할 수 있습니다 |
+| `docs/` (로컬 전용, gitignore) | Claude가 수정할 수 있지만 커밋하지 않습니다 |
 
 다음 순서로 진행하세요:
 

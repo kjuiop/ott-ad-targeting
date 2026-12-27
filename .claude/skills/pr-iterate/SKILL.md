@@ -21,7 +21,8 @@ description: PR 리뷰 → 반영을 LGTM이 나올 때까지 반복하고 squas
 | 파일 | APPLY 단계에서 |
 |---|---|
 | `model/`, `serving/` (학습 코드) | Claude가 고치지 않습니다. 무엇을 왜 고칠지 설명하고 **사용자가 직접 고쳐 푸시할 때까지 루프를 멈춥니다**. 사용자가 "고쳤어"라고 하면 답댓글 후 REVIEW로 돌아갑니다 |
-| `.github/`, `.claude/`, `docs/`, `CLAUDE.md`, `README.md` | Claude가 직접 고치고 커밋·푸시합니다 |
+| `.github/`, `.claude/`, `CLAUDE.md`, `README.md` | Claude가 직접 고치고 커밋·푸시합니다 |
+| `docs/` (로컬 전용, gitignore) | Claude가 고칠 수 있지만 커밋 대상이 아닙니다 |
 
 ---
 
